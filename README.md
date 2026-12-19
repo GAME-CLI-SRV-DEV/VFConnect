@@ -9,4 +9,7 @@ Please Note that the server you are connecting with this tool Requires a Account
 # About the Server
 > [!CAUTION]
 > The Public Server Will Go Down in December 22 2026, Due to VoiceForge Not Liking Public VoiceForge Servers.\
-> after Dec 22 2026, this software is now requirement.
+> after Dec 22 2026, this software is now requirement because the VoiceForge community server would be privately running.
+> there were some comments saying this: 
+
+for example: if the server is `https://voiceforge-tcvi.onrender.com`, and the app is `vfconnect.app`, the server would be placed on `https://vfconnect.app/service/${encodeURIComponent(legacyModeSelected)}_makewav?server=voiceforge-tcvi.onrender.com&text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`
